@@ -1,0 +1,5 @@
+order-id,purchase-date,buyer-name,product-name,sku,quantity-purchased,item-price,shipping-price,item-tax,order-total,ship-to-city,ship-to-state,ship-to-postal-code,order-status
+111-2345678-9012345,2023-10-27T10:30:00Z,Alice Johnson,"Premium Coffee Beans, 1kg Bag",COF-PREM-1KG,1,24.99,5,2.5,32.49,New York,NY,10001,Shipped
+112-8765432-1098765,2023-10-27T11:45:12Z,Bob Smith,Ergonomic Wireless Mouse,MSE-ERGO-WRL,1,45.5,0,4.1,49.6,Los Angeles,CA,90001,Shipped
+113-1122334-4455667,2023-10-28T09:05:30Z,Charlie O'Malley,USB-C Charging Cable (2-Pack),CBL-USBC-2PK,2,12,3.5,2.16,29.66,Chicago,IL,60601,Pending
+114-5566778-8899001,2023-10-28T14:22:05Z,Diana Prince,"The ""Ultimate"" Guide to TypeScript Book",BK-TS-ULT-01,1,39.95,5,3.6,48.55,Austin,TX,78701,Shipped

@@ -1,0 +1,29 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model MasterOrder {
+  id Int @id @default(autoincrement()) 
+  orderId String @map("order-id")
+  purchaseDate DateTime @map("purchase-date")
+  buyerName String @map("buyer-name")
+  productName String @map("product-name")
+  sku String @map("sku")
+  quantityPurchased Int @map("quantity-purchased")
+  itemPrice Int @map("item-price")
+  shippingPrice Int @map("shipping-price")
+  itemTax Int @map("item-tax")
+  orderTotal Int @map("order-total")
+  shipToCity String @map("ship-to-city")
+  shipToState String @map("ship-to-state")
+  shipToPostalCode Int @map("ship-to-postal-code")
+  orderStatus Int @map("order-status")
+}
